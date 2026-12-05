@@ -1,0 +1,22 @@
+{
+  "Name": "TWC_USA (Konkoly et al., 2023)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Karen Konkoly",
+    "Ken Paller",
+    "Remington Mallett"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.22106123.v1",
+      "URL": "https://figshare.com/articles/dataset/TWC_USA/22106123"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://figshare.com/articles/dataset/TWC_USA/22106123"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
