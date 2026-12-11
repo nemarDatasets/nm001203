@@ -26,4 +26,4 @@ R-HEOG	EOG	uV	0.0	500.0	ElectroOculoGram	1000	good	n/a
 L-VEOG	EOG	uV	0.0	500.0	ElectroOculoGram	1000	good	n/a
 26	EEG	uV	0.0	500.0	ElectroEncephaloGram	1000	good	n/a
 27	EEG	uV	0.0	500.0	ElectroEncephaloGram	1000	good	n/a
-Status	TRIG	uV	0.0	500.0	Trigger	1000	good	n/a
+Status	TRIG	n/a	0.0	500.0	Trigger	1000	good	n/a

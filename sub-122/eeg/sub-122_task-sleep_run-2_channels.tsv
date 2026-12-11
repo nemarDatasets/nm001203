@@ -13,4 +13,4 @@ EMG1	EMG	uV	0.0	500.0	ElectroMyoGram	1000	good	n/a
 EMG2	EMG	uV	0.0	500.0	ElectroMyoGram	1000	good	n/a
 LMSTD	EEG	uV	0.0	500.0	ElectroEncephaloGram	1000	good	n/a
 HR	MISC	uV	0.0	500.0	Miscellaneous	1000	good	n/a
-Status	TRIG	uV	0.0	500.0	Trigger	1000	good	n/a
+Status	TRIG	n/a	0.0	500.0	Trigger	1000	good	n/a
