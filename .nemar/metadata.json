@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "TWC_USA (Konkoly et al., 2023)",
+  "description": "Polysomnographic EEG recordings from the Northwestern University (USA) team's two-way communication experiments, part of the Dream EEG and Mentation (DREAM) collection. The dataset has 33 sleep recordings from 19 subject labels, mostly REM sleep with some N1 and N2. It supports study of real-time experimenter-dreamer dialogue and of dream experience reports.",
+  "methods_description": "Polysomnographic recordings including EEG, EMG and EOG were collected during sleep, with some provoked awakenings and structured responses. Original EDF files were packaged into BIDS without filtering or resampling, at a sampling frequency of 1000 Hz.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Karen Konkoly": {
       "orcid": "0000-0002-1094-1408"
@@ -8,6 +13,30 @@
     "Ken Paller": {},
     "Remington Mallett": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Sleep, REM",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012895"
+    },
+    {
+      "term": "Dreams",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
+    },
+    {
+      "term": "polysomnography"
+    },
+    {
+      "term": "lucid dreaming"
+    },
+    {
+      "term": "two-way communication"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.22106123.v1",
@@ -23,54 +52,28 @@
       "identifier": "https://nemar.org/dataset/nm001203",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.cub.2021.01.026",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "TWC_USA (Konkoly et al., 2023)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "1.88 GB (34 files)"
   ],
   "formats": [
     ".edf",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "description": "Polysomnographic EEG recordings from a US team's two-way communication experiments with dreamers, collected at Northwestern University. The dataset contains 33 sleep recordings from 19 subject labels (about 10.3 hours), mostly REM sleep, with some N1 and N2. It is part of the Dream EEG and Mentation (DREAM) collection and supports research on real-time dialogue with sleeping participants and on dream experience.",
-  "methods_description": "Polysomnographic recordings including EEG, EMG, and EOG, sampled at 1000 Hz and stored as EDF files. Some awakenings were provoked, and participants gave structured responses about their experiences. Recordings are unmodified except for anonymised header fields.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
-    },
-    {
-      "term": "Dreams",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
-    },
-    {
-      "term": "Sleep, REM",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012895"
-    },
-    {
-      "term": "Polysomnography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
-    },
-    {
-      "term": "two-way communication"
-    }
-  ],
-  "source_hash": "4dcb8c2796f43b7c8d4749b9ce7a0f2e82655cb06324a219f3c5269b43802adc"
+  "source_hash": "67002b64c7d62bf0d7687561c4232b6b72170467d08954efb3880e61255f9e78"
 }
