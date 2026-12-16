@@ -19,7 +19,7 @@
     "https://doi.org/10.1016/j.cub.2021.01.026",
     "https://figshare.com/articles/dataset/TWC_USA/22106123/1"
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "All experimental procedures involving human participants were reviewed and approved by the Institutional Review Board at Northwestern University, and all participants provided written informed consent."

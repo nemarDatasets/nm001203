@@ -1,3 +1,6 @@
+1.0.3 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.2 2026-12-11
   - Add root CC-BY-4.0 LICENSE and .gitattributes keeping metadata and NeuralReport files in regular Git.
   - Normalize TRIG channel units from uV to n/a across *_channels.tsv files.
