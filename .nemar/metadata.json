@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "TWC_USA (Konkoly et al., 2023)",
-  "description": "Polysomnographic EEG recordings from the Northwestern University (USA) team's two-way communication experiments, part of the Dream EEG and Mentation (DREAM) collection. The dataset has 33 sleep recordings from 19 subject labels, mostly REM sleep with some N1 and N2. It supports study of real-time experimenter-dreamer dialogue and of dream experience reports.",
-  "methods_description": "Polysomnographic recordings including EEG, EMG and EOG were collected during sleep, with some provoked awakenings and structured responses. Original EDF files were packaged into BIDS without filtering or resampling, at a sampling frequency of 1000 Hz.",
+  "description": "Polysomnographic EEG recordings from the USA team of a two-way communication study with dreamers, part of the Dream EEG and Mentation (DREAM) collection. The dataset has 33 sleep recordings from 19 subject labels, collected at Northwestern University and totalling about 10.3 hours. The recordings are mostly REM sleep, with some N1 and N2. They accompany research on real-time dialogue between experimenters and dreamers during REM sleep.",
+  "methods_description": "Polysomnographic recordings including EEG, EMG, and EOG were collected at 1000 Hz during sleep, with some provoked awakenings and structured responses. Original EDF files were packaged into BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,7 +28,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
     },
     {
-      "term": "polysomnography"
+      "term": "Polysomnography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
     },
     {
       "term": "lucid dreaming"
@@ -75,5 +77,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "67002b64c7d62bf0d7687561c4232b6b72170467d08954efb3880e61255f9e78"
+  "source_hash": "e0c802cbc3b947f3934c708e60b2f4d78350de6cea24692089472fd3e56fe7d8"
 }
