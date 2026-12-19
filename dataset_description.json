@@ -23,5 +23,6 @@
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "All experimental procedures involving human participants were reviewed and approved by the Institutional Review Board at Northwestern University, and all participants provided written informed consent."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001203"
 }
