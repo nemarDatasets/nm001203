@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "TWC_USA (Konkoly et al., 2023)",
-  "description": "Polysomnographic EEG recordings from the USA team of a two-way communication study with dreamers, part of the Dream EEG and Mentation (DREAM) collection. The dataset has 33 sleep recordings from 19 subject labels, collected at Northwestern University and totalling about 10.3 hours. The recordings are mostly REM sleep, with some N1 and N2. They accompany research on real-time dialogue between experimenters and dreamers during REM sleep.",
-  "methods_description": "Polysomnographic recordings including EEG, EMG, and EOG were collected at 1000 Hz during sleep, with some provoked awakenings and structured responses. Original EDF files were packaged into BIDS without filtering or resampling.",
+  "description": "Polysomnographic EEG recordings from the USA team's two-way communication experiment, in which experimenters and dreamers held real-time dialogue during REM sleep. The dataset includes 33 recordings from 19 participants, totaling about 10.3 hours, with sleep stages and dream experience reports. It is part of the Dream EEG and Mentation (DREAM) collection, recorded at Northwestern University.",
+  "methods_description": "Overnight polysomnographic recordings (EEG, EMG, EOG) sampled at 1000 Hz and stored as EDF files. Participants were sometimes awakened to give structured reports of dream experience. Original recordings were packaged into BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,9 +18,9 @@
       "term": "EEG"
     },
     {
-      "term": "Sleep, REM",
+      "term": "Sleep",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012895"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     },
     {
       "term": "Dreams",
@@ -28,15 +28,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
     },
     {
-      "term": "Polysomnography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
+      "term": "REM sleep"
     },
     {
-      "term": "lucid dreaming"
+      "term": "polysomnography"
     },
     {
       "term": "two-way communication"
+    },
+    {
+      "term": "lucid dreaming"
     }
   ],
   "related_identifiers": [
@@ -77,5 +78,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "e0c802cbc3b947f3934c708e60b2f4d78350de6cea24692089472fd3e56fe7d8"
+  "source_hash": "dfac68961c65001fe882ddaca9d18360a4894174ef3c755209251aa0c9174ca3"
 }
